@@ -1,8 +1,0 @@
-#!/bin/bash
- name=" maya khaled "
-echo "$name" 
-echo "my name is $name " 
-
-read name2
-echo "hello  $name2 , welcome"
-
